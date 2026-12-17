@@ -5023,6 +5023,7 @@ resource "aws_iam_policy" "instance_orchestrator_ec2_managed_policy" {
         "ec2:DescribeAccountAttributes",
         "ec2:DescribeAddresses",
         "ec2:DescribeAvailabilityZones",
+        "ec2:DescribeFleets",
         "ec2:DescribeImages",
         "ec2:DescribeInstanceAttribute",
         "ec2:DescribeInstanceCreditSpecifications",
